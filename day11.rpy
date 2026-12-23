@@ -474,49 +474,12 @@ label day11:
 
     hide sp_ul_014
 
-
-    image an_11_01: # Анимация с Ульяной и Алисой на ночной рыбалке
-        
-        "images/an/an11day/an_d11_01.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an11day/an_d11_02.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an11day/an_d11_03.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an11day/an_d11_04.png" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an11day/an_d11_05.png" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an11day/an_d11_06.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an11day/an_d11_01.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an11day/an_d11_03.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an11day/an_d11_04.png" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an11day/an_d11_07.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an11day/an_d11_08.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an11day/an_d11_09.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an11day/an_d11_10.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-  
-        repeat
-
-
-    scene an_d11_01_bg with dissolve
+    scene cg fishing_civil with dissolve
 
 
     stop music fadeout 0.5
 
     queue music "audio/music/z_153.mp3"
-
-
-    show an_11_01
-
 
     $_window_hide()
 
@@ -533,7 +496,7 @@ label day11:
     "Попался только рак. Он вцепился в рыбу и ни в какую не хотел отпускать. Еле клешни разжали. Так он в авоську и попал с рыбой и потом в уху."
 
 
-    scene bg watchmans_cabin with dissolve
+    scene bg watchmans_cabin2 with dissolve
 
 
     stop music fadeout 0.5
@@ -541,15 +504,15 @@ label day11:
     queue music "audio/music/z_155.mp3"
 
 
-    show sp_al_005:
-        yalign 0.0 subpixel True
-        xalign 0.9 subpixel True
-        zoom 0.6
+    #show sp_al_005:
+    #    yalign 0.0 subpixel True
+    #    xalign 0.9 subpixel True
+    #    zoom 0.6
     
-    show sp_ul_012:
-        yalign 0.4 subpixel True
-        xalign 0.7 subpixel True
-        zoom 0.5
+    #show sp_ul_012:
+    #    yalign 0.4 subpixel True
+    #    xalign 0.7 subpixel True
+    #    zoom 0.5
 
     "Петрович сильно удивился, когда мы ему показали улов. Он не спал. Он же сторож. И сразу засуетился с ухой."
 

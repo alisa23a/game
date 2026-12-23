@@ -225,9 +225,9 @@ label day1:
     pause (10000000000000000000000.0)
 
 
-    stop music fadeout 0.5
+    stop music fadeout 1
 
-    queue music  "audio/music/z_131.mp3"
+    queue music  "audio/music/z_131.mp3" fadein 2
 
     scene cg ul_in_buss with dissolve
 
@@ -285,14 +285,28 @@ label day1:
         pause 0.3
         "images/prolog/dream/20.webp"
         pause 0.3
-        # "images/prolog/dream/21.webp"
-        # pause 0.3
-        # "images/prolog/dream/22.webp"
-        # pause 0.3
-        # "images/prolog/dream/23.webp"
-        # pause 0.3
-        # "images/prolog/dream/24.webp"
-        # pause 0.3
+        "images/prolog/dream/21.webp"
+        pause 0.3
+        "images/prolog/dream/22.webp"
+        pause 0.3
+        "images/prolog/dream/23.webp"
+        pause 0.3
+        "images/prolog/dream/24.webp"
+        pause 0.3
+        "images/prolog/dream/25.webp"
+        pause 0.3
+        "images/prolog/dream/26.webp"
+        pause 0.3
+        "images/prolog/dream/27.webp"
+        pause 0.3
+        "images/prolog/dream/28.webp"
+        pause 0.3
+        "images/prolog/dream/29.webp"
+        pause 0.3
+        "images/prolog/dream/30.webp"
+        pause 0.3
+        "images/prolog/dream/31.webp"
+        pause 0.3
         
         "images/prolog/dream/1.webp"
         pause 0.3
@@ -303,10 +317,9 @@ label day1:
 
 
 
+    stop music fadeout 1
 
-    stop music fadeout 0.5
-
-    queue music  "audio/music/dream.mp3"
+    queue music  "audio/music/dream.mp3" fadein 1.5
 
 
     scene p_dream with dissolve
@@ -316,9 +329,9 @@ label day1:
 
     stop music
 
-    play music "audio/music/z_017_1.mp3"
+    play music "audio/music/z_017_1.mp3" fadein 1.5
 
-    scene cg ul_in_buss with dissolve
+    scene cg ul_in_buss_light with dissolve
 
     "И вдруг я проснулась. И всё тихо так... И главное, светло. И я ещё подумала, ведь же ночь была...  Звёзды. Я точно помню. Неужели мы всю ночь ехали?"
 
@@ -328,15 +341,15 @@ label day1:
 
     "Но где все дети и воспитательница, что была с нами? Почему они меня оставили? От вопросов кружилась голова. Ну и вообще всё кружилось, как будто я все еще лечу."
 
-    scene cg ul_in_buss with dissolve
+    #scene cg ul_in_buss with dissolve
 
     pause (10000000000000000000000.0)
 
 
   
-    stop music fadeout 0.5
+    stop music fadeout 1
 
-    queue music  "audio/music/z_022.mp3"
+    queue music  "audio/music/z_022.mp3" fadein 2
 
   #scene cg ul_out_buss with dissolve
     scene cg buss_gates with dissolve
@@ -363,7 +376,7 @@ label day1:
 
     od "И не по годам рассудительна, так сказал твой отец. Сказал, что тебе будет скучно в младших группах. Очень просил. Я согласилась. Будь достойна своего отряда."
 
-    "Вот значит как... Папа, оказывается, успел позвонить в лагерь. Ха, это я-то не по годам рассудительна? Ну-ну."
+    "Вот, значит, как... Папа, оказывается, успел позвонить в лагерь. Ха, это я-то не по годам рассудительна? Ну-ну."
 
     scene cg od_bench with dissolve
 

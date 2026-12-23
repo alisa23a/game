@@ -129,48 +129,49 @@ label day4:
 
     #Анимация Ульяна у костра
 
-    image al_ul_campfire:
+    #image al_ul_campfire:
         
-        "images/an/an4day/an_d04_27.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_28.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_29.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_30.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_31.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_32.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_33.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_34.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_35.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_36.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_47.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_48.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_49.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an4day/an_d04_50.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
+        #"images/an/an4day/an_d04_27.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_28.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_29.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_30.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_31.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_32.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_33.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_34.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_35.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_36.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_47.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_48.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_49.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/an/an4day/an_d04_50.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
 
   
-        repeat
+        #repeat
 
-
+    scene cg ul_al_fire 
+    with fade
 
     stop music fadeout 0.5
 
     queue music "audio/music/z_180.mp3"
 
 
-    scene al_ul_campfire with dissolve
+    #scene al_ul_campfire with dissolve
 
     pause (1000000000000000000.0)
 
@@ -584,7 +585,7 @@ label day4:
     "Конечно, дверь я не закрыла, но успела щелкнуть выключателем. Скатившись кубарем с крыльца, я бросилась в кусты. Пробежав вдоль домиков, углубилась в лес."
 
 
-    scene cg ul_running_forest with dissolve
+    scene cg ul_running_forest1 with dissolve
 
     "Я бежала, и мне казалось, что за мной гонится вся команда кибернетиков во главе с куклой-роботом."
 
@@ -657,17 +658,9 @@ label day4:
 
     scene cg ul_ruins2 with dissolve
 
-    pause (1000000000000000000.0)
-
-
-    scene cg ul_ruins3 with dissolve
-
     "Вдруг, мне показалось, что кошка на ковре смотрит в мою сторону. Глаза её поблескивали и были точь-в-точь как живые. Но ведь сначала её глаза были закрыты!"
 
     "Я могла бы поспорить с кем угодно, что они были закрыты! Я отступила назад."
-
-
-    scene cg ul_ruins4 with dissolve
 
     "Неожиданно темный кошачий силуэт отделился от ковра и двинулся прямо на меня!"
 
@@ -758,19 +751,20 @@ label day4:
 
     #Анимация Пионер моргает
 
-    image pi_blinking:
+    #image pi_blinking:
   
-        "images/cg/cg_day4/cg pi_blink1.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5  
-        "images/cg/cg_day4/cg pi_blink2.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/cg/cg_day4/cg pi_blink1.webp" with Dissolve(0.5, alpha=True)
-        pause 9.5
+        #"images/cg/cg_day4/cg pi_blink1.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5  
+        #"images/cg/cg_day4/cg pi_blink2.webp" with Dissolve(0.5, alpha=True)
+        #pause 0.5
+        #"images/cg/cg_day4/cg pi_blink1.webp" with Dissolve(0.5, alpha=True)
+        #pause 9.5
   
-        repeat
+        #repeat
 
-
-    scene pi_blinking with dissolve
+    #scene pi_blinking with dissolve
+    
+    scene cg pi_blink1 with dissolve
 
     "Я вглядывалась, но так и не смогла увидеть его глаз. Густая челка закрывала их почти полностью."
 

@@ -464,9 +464,9 @@ label day10:
     pause (10000000000000000000000.0)
 
     
-    scene cg squad_fight with dissolve
+    #scene cg squad_fight with dissolve
 
-    pause (10000000000000000000000.0)
+    #pause (10000000000000000000000.0)
 
 
     scene bg stadium2 with dissolve
@@ -744,62 +744,12 @@ label day10:
     hide sp_ul_014
 
 
-    image spec_nb_02_an_04: # Анимация Ульяна карате
-        
-
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_26.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_27.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_28.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_29.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_30.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_31.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_32.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_33.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_34.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_35.webp" with Dissolve(0.5, alpha=True)
-        pause 0.25
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_36.webp" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_35.webp" with Dissolve(0.5, alpha=True)
-        pause 0.25
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_34.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_33.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_32.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_31.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_30.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_29.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_28.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_27.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
-        "images/an/an_spec_nb/an_spec_nb_02/an_spec_nb_02_26.webp" with Dissolve(0.5, alpha=True)
-        pause 0.1
+    scene karate with dissolve
 
 
-        repeat
+    #$ renpy.music.set_volume(0.00, delay=1.0, channel='music')
 
-
-    scene spec_nb_02_an_04 with dissolve
-
-
-    $ renpy.music.set_volume(0.00, delay=1.0, channel='music')
-
-    play miscSounds "audio/music/z_035.mp3" noloop
+    #play miscSounds "audio/music/z_035.mp3" noloop
 
 
     pause (10000000000000000000000.0)
@@ -808,10 +758,10 @@ label day10:
     scene bg camp_artifacts with dissolve
 
 
-    stop miscSounds fadeout 1.0
+    #stop miscSounds fadeout 1.0
 
 
-    $ renpy.music.set_volume(1.00, delay=1.0, channel='music')
+    #$ renpy.music.set_volume(1.00, delay=1.0, channel='music')
 
 
     show sp_ul_014:
@@ -1371,9 +1321,8 @@ label day10:
         # xalign 0.432 subpixel True
         # #zoom 0.8
 
-    pe "(Грозно) \nТы кто такой, малец, чтобы старших перебивать?!"
-
-
+    pe "(Грозно) \nТы кто такой, малец, чтобы старших перебивать?! За такое неуважение, малец, в мое время  секли розгами! У нас в гимназии строго было, Розги нет, так вот есть палка ..! (притворно тянется к своей палке)"
+    
     scene bg stage3 with dissolve
 
 

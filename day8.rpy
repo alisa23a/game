@@ -29,7 +29,8 @@ label day8:
     stop music fadeout 0.5
 
     play music "audio/music/z_300.mp3"
-
+    
+    scene cg ul_sleepy
 
     $ show_quick_menu = False
 
@@ -39,35 +40,6 @@ label day8:
 
     $ show_quick_menu = True
 
-    
-    image tent:
-    
-    #Анимация лицо Ульяны, размышляет лёжа в шалаше
-
-        "images/an/an8day/an002/an_002_001.jpg" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an002/an_002_002.jpg" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an002/an_002_003.jpg" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an002/an_002_004.jpg" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an002/an_002_005.jpg" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an002/an_002_006.jpg" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an002/an_002_007.jpg" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an002/an_002_008.jpg" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an002/an_002_009.jpg" with Dissolve(0.5, alpha=True)
-        pause 1.0
-
-        repeat
-
-
-    scene tent with dissolve
-
     stop music fadeout 0.5
 
     queue music "audio/music/z_005.mp3"
@@ -76,67 +48,6 @@ label day8:
     "Я проснулась от звонкого чириканья птиц. Утро было прохладным и вылезать из спальника не хотелось."
 
     "Я с удивлением рассматривала ветки над головой,  пытаясь вспомнить события минувшего дня."
-
-
-    image hut:
-    
-    #Анимация лицо Ульяны, вход в шалаш, сонная
-
-        "images/an/an8day/an003/an_003_001-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_002-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_003-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_004-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_005-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_006-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_007-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_008-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_009-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_010-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_011-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_012-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_013-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_014-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_013-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_012-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_011-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_015-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_016-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_017-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_018-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_019-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_020-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an003/an_003_021-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-
-
-        repeat
-
-
-    scene hut with dissolve
-
 
     stop music fadeout 0.5
 
@@ -188,17 +99,14 @@ label day8:
     "Как всегда, его глаз не было видно из-под свисающей челки и я не могла понять, в каком он настроении. Потом мы разожгли костер на острове."
 
     "Мы сидели у костра, пытаясь увидеть звезды в нахмуренном небе."
-
-    "А потом пошел дождь. Мы спрятались в шалаш."
-
-
+    
     scene bg hut with dissolve
 
+    "А потом пошел дождь. Мы спрятались в шалаш."
 
     stop music fadeout 0.5
 
     queue music "audio/music/z_003.mp3"
-
 
     "А капли так усыпляющее стучали по крыше..."
 
@@ -541,41 +449,8 @@ label day8:
 
     hide sp_pi_001
 
-    image ul_pi_islang_bg1 = "images/an/an8day/an004/an_004_000_1-min.webp"
-
- 
-    image ul_pi_island_01:
-
-    #Анимация Ульяна в купальнике 1
-
-        "images/an/an8day/an004/an_004_001-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an004/an_004_002-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an004/an_004_003-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an004/an_004_004-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an004/an_004_005-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an004/an_004_006-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an004/an_004_007-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an004/an_004_008-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an004/an_004_009-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-
-
-        repeat
-
-
-
-    scene ul_pi_islang_bg1 with dissolve
-    
-    show ul_pi_island_01
-
+    scene ul_pi_island_bg1
+    with dissolve
 
     "Я сняла рубашку и юбку и осталась в купальнике."
 
@@ -593,9 +468,7 @@ label day8:
 
 
 
-    scene ul_pi_islang_bg1 with dissolve
-    
-    show ul_pi_island_01
+    scene ul_pi_island_bg1 with dissolve
 
     ul "Ну, как хочешь. Тогда помечтаем. А что, если этот баркас восстановить, подлатать борт, парус поставить?"
 
@@ -611,9 +484,7 @@ label day8:
     pi "Да, это моя мечта. Если повезет, то можно добраться до моря."
 
 
-    scene ul_pi_islang_bg1 with dissolve
-    
-    show ul_pi_island_01
+    scene ul_pi_island_bg1 with dissolve
 
     ul "А может, все таки искупаемся?"
 
@@ -629,89 +500,12 @@ label day8:
 
     hide ul_pi_island_01
 
-
-
-    image ul_pi_beach_bg1 = "images/an/an8day/an006/an_006_000-min.webp"
-
-    image ul_pi_beach_01:
- 
-    #Анимация Ульяна и Пионер на пляже 1 (здесь одна Ульяна)
-
-        "images/an/an8day/an006/an_006_001-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_002-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_003-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_004-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_005-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_006-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_007-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_008-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_009-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_010-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_011-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_012-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_013-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        
-        repeat
-
-
-    image ul_pi_beach_02:
- 
-    #Анимация Ульяна и Пионер на пляже 2
-
-        "images/an/an8day/an006/an_006_014-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_015-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_016-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_017-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_018-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_019-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_020-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_021-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_022-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_023-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_024-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_025-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        "images/an/an8day/an006/an_006_026-min.webp" with Dissolve(0.5, alpha=True)
-        pause 1.0
-        
-        repeat
-
-
-
     scene ul_pi_beach_bg1 with dissolve
     
-    show ul_pi_beach_01
-    
-    "Мы искупались и лежали на песке я мечтала, смотрела на небо, пролетающих над головой птиц и облака."
+    "Мы искупались и сидели на песке. Потом я лёжа мечтала, смотрела на небо, пролетающих над головой птиц и облака."
 
 
     scene ul_pi_beach_bg1
-
-    show ul_pi_beach_02
 
     pause (10000000000)
 
@@ -814,7 +608,7 @@ label day8:
     "Я точно та, кто я на самом деле."
 
 
-    scene cg ul_pi_campfire with dissolve
+    scene cg ul_pi_campfire with fade
 
 
     stop music fadeout 0.5

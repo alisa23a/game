@@ -19,7 +19,7 @@ label day2:
     show screen current_day with fade
 
 
-    play music "audio/music/z_300.mp3"
+    play music "audio/music/z_300.mp3" fadein 2.5
 
 
     $ show_quick_menu = False
@@ -37,7 +37,7 @@ label day2:
 
     stop music fadeout 0.5
 
-    queue music "audio/music/z_055.mp3"
+    queue music "audio/music/z_055.mp3" fadein 2.5
 
 
     image an_10_01: # Анимация с Ульяной, лежащей в комнате и пишущей дневник

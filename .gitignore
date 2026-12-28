@@ -1,0 +1,14 @@
+*.rpyc
+*.rpymc
+*.rpyb
+game/cache/
+cache/
+*.rpy.bak
+*.rpym.bak
+log.txt
+traceback.txt
+errors.txt
+game/saves/
+saves/
+tmp/
+.android.json

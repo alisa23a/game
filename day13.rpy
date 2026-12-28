@@ -289,51 +289,17 @@ label day13_2:
 
     "Вскоре весь отряд собрался наверху."
 
-
-
-    image an_13_01: #Анимация Ульяна карты
-
-        "images/an/an13day/an_d13_01.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an13day/an_d13_02.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an13day/an_d13_03.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an13day/an_d13_04.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an13day/an_d13_05.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an13day/an_d13_03.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an13day/an_d13_06.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an13day/an_d13_07.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an13day/an_d13_06.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an13day/an_d13_07.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-        "images/an/an13day/an_d13_06.png" with Dissolve(0.5, alpha=True)
-        pause 0.5
-
-  
-        repeat 
-
-
-    scene an_d13_01_bg with dissolve
-
-
     stop music fadeout 0.5
 
     queue music "audio/music/z_201.mp3"
 
 
-    show an_13_01
+    #show an_13_01
 
-    pause (10000000000000000000000.0)
+    #pause (10000000000000000000000.0)
 
 
-    scene bg attic_inside with dissolve
+    #scene bg attic_inside with dissolve
 
     show sp_sl_001:
         yalign 0.1 subpixel True
